@@ -7,7 +7,7 @@
   "ACES.JK:volatility": false,
   "ADMR.JK:buy_target": false,
   "ADMR.JK:death_cross": false,
-  "ADMR.JK:rsi_oversold": true,
+  "ADMR.JK:rsi_oversold": false,
   "ADMR.JK:sell_target": false,
   "ADMR.JK:volatility": false,
   "ADRO.JK:buy_target": false,
