@@ -98,7 +98,7 @@
   "BRPT.JK:buy_target": false,
   "BRPT.JK:death_cross": false,
   "BRPT.JK:rsi_oversold": false,
-  "BRPT.JK:volatility": false,
+  "BRPT.JK:volatility": true,
   "BSDE.JK:buy_target": false,
   "BSDE.JK:death_cross": false,
   "BSDE.JK:golden_cross": false,
@@ -110,7 +110,7 @@
   "BUKA.JK:death_cross": true,
   "BUKA.JK:golden_cross": false,
   "BUKA.JK:rsi_overbought": false,
-  "BUKA.JK:rsi_oversold": false,
+  "BUKA.JK:rsi_oversold": true,
   "BUKA.JK:sell_target": false,
   "BUKA.JK:volatility": false,
   "CPIN.JK:buy_target": false,
@@ -296,6 +296,6 @@
   "WIIM.JK:golden_cross": false,
   "WIIM.JK:rsi_overbought": false,
   "WIIM.JK:rsi_oversold": false,
-  "WIIM.JK:sell_target": false,
+  "WIIM.JK:sell_target": true,
   "WIIM.JK:volatility": false
 }
